@@ -1,0 +1,11 @@
+{
+  "firstname": "Edge",
+  "lastname": "Case",
+  "totalprice": 0,
+  "depositpaid": false,
+  "bookingdates": {
+    "checkin": "2026-01-01",
+    "checkout": "2026-01-01"
+  },
+  "additionalneeds": ""
+}

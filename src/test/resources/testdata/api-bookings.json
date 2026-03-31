@@ -1,0 +1,24 @@
+[
+  {
+    "firstname": "John",
+    "lastname": "Doe",
+    "totalprice": 100,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2026-01-01",
+      "checkout": "2026-01-02"
+    },
+    "additionalneeds": "Breakfast"
+  },
+  {
+    "firstname": "Jane",
+    "lastname": "Smith",
+    "totalprice": 250,
+    "depositpaid": false,
+    "bookingdates": {
+      "checkin": "2026-02-10",
+      "checkout": "2026-02-15"
+    },
+    "additionalneeds": "Late Checkout"
+  }
+]
